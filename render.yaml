@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: hy-music-pwa
+    runtime: docker
+    plan: free
+    envVars:
+      - key: HY_CLIENT_REGISTER_URL
+        value: https://script.google.com/macros/s/AKfycbwsg9iwcY5q5q-lvjugLCXHw-NCHBTu4RvrQiV3xp2tzZaNBDel0PXeKntrKRrmEFOX/exec
+      - key: MIN_WEB_VERSION
+        value: "1.0.23"
+      - key: BYPASS_AUTH
+        value: "false"

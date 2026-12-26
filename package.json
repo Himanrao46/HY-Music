@@ -1,0 +1,20 @@
+{
+  "name": "hy-music-web-pwa",
+  "version": "1.0.23",
+  "description": "HY Music iPhone & Web PWA (Zero YouTube API Key — InnerTube + yt-dlp fallback)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "youtubei.js": "^13.4.0"
+  }
+}
